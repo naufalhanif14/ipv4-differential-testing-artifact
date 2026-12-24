@@ -1,0 +1,126 @@
+vector_id,category,input_str,note,RFC_Strict,Python_ipaddress,Winsock_inet_aton,Winsock_inet_pton,DotNet_IPAddress,NodeJS_net_isIPv4,Java_InetAddress_ofLiteral,n_accept,differential_disagreement
+S001,S1_Canonical_Valid,192.168.1.0,RFC 1918 /27 network ID in case study,1,1,1,1,1,1,1,6,0
+S002,S1_Canonical_Valid,192.168.1.1,RFC 1918 typical first host,1,1,1,1,1,1,1,6,0
+S003,S1_Canonical_Valid,192.168.1.30,RFC 1918 /27 last usable host,1,1,1,1,1,1,1,6,0
+S004,S1_Canonical_Valid,192.168.1.31,RFC 1918 /27 broadcast address in case study,1,1,1,1,1,1,1,6,0
+S005,S1_Canonical_Valid,192.168.1.255,RFC 1918 /24 broadcast address,1,1,1,1,1,1,1,6,0
+S006,S1_Canonical_Valid,10.0.0.1,RFC 1918 Class A private host,1,1,1,1,1,1,1,6,0
+S007,S1_Canonical_Valid,172.16.0.1,RFC 1918 Class B private host,1,1,1,1,1,1,1,6,0
+S008,S1_Canonical_Valid,192.0.2.1,RFC 5737 TEST-NET-1,1,1,1,1,1,1,1,6,0
+S009,S1_Canonical_Valid,198.51.100.1,RFC 5737 TEST-NET-2,1,1,1,1,1,1,1,6,0
+S010,S1_Canonical_Valid,203.0.113.1,RFC 5737 TEST-NET-3,1,1,1,1,1,1,1,6,0
+S011,S1_Canonical_Valid,8.8.8.8,Public unicast DNS address,1,1,1,1,1,1,1,6,0
+S012,S1_Canonical_Valid,1.1.1.1,Public unicast address,1,1,1,1,1,1,1,6,0
+S013,S1_Canonical_Valid,169.254.1.1,RFC 3927 link-local address,1,1,1,1,1,1,1,6,0
+S014,S1_Canonical_Valid,100.64.0.1,RFC 6598 shared address space,1,1,1,1,1,1,1,6,0
+S015,S1_Canonical_Valid,192.88.99.1,Legacy 6to4 relay anycast,1,1,1,1,1,1,1,6,0
+S016,S1_Canonical_Valid,198.18.0.1,Benchmarking block RFC 2544,1,1,1,1,1,1,1,6,0
+S017,S1_Canonical_Valid,0.0.0.0,RFC 1122 unspecified/this-host,1,1,1,1,1,1,1,6,0
+S018,S1_Canonical_Valid,0.1.2.3,RFC 1122/6890 this-network block,1,1,1,1,1,1,1,6,0
+S019,S1_Canonical_Valid,127.0.0.0,RFC 1122 loopback network ID,1,1,1,1,1,1,1,6,0
+S020,S1_Canonical_Valid,127.0.0.1,RFC 1122 loopback host,1,1,1,1,1,1,1,6,0
+S021,S1_Canonical_Valid,127.255.255.255,RFC 1122 loopback top address,1,1,1,1,1,1,1,6,0
+S022,S1_Canonical_Valid,224.0.0.1,Multicast all-hosts,1,1,1,1,1,1,1,6,0
+S023,S1_Canonical_Valid,239.255.255.255,Organization-local multicast,1,1,1,1,1,1,1,6,0
+S024,S1_Canonical_Valid,240.0.0.1,Reserved for future use (Class E),1,1,1,1,1,1,1,6,0
+S025,S1_Canonical_Valid,255.255.255.255,Limited broadcast RFC 919,1,1,1,1,1,1,1,6,0
+S026,S1_Canonical_Valid,255.255.255.224,Canonical /27 subnet mask,1,1,1,1,1,1,1,6,0
+S027,S1_Canonical_Valid,255.255.255.254,Canonical /31 subnet mask,1,1,1,1,1,1,1,6,0
+S028,S1_Canonical_Valid,255.255.255.252,Canonical /30 subnet mask,1,1,1,1,1,1,1,6,0
+S029,S1_Canonical_Valid,255.0.0.0,Canonical /8 subnet mask,1,1,1,1,1,1,1,6,0
+S030,S1_Canonical_Valid,192.168.100.200,Canonical multi-digit octets,1,1,1,1,1,1,1,6,0
+S031,S2_Leading_Zero_Octal,010.0.0.1,Leading zero (octal 8 vs decimal 10),0,0,1,0,1,0,1,3,1
+S032,S2_Leading_Zero_Octal,192.168.01.1,Leading zero in 3rd octet,0,0,1,0,1,0,1,3,1
+S033,S2_Leading_Zero_Octal,192.168.001.001,Zero-padded 3-digit octets,0,0,1,0,1,0,1,3,1
+S034,S2_Leading_Zero_Octal,192.168.1.00,Double zero in last octet,0,0,1,0,1,0,1,3,1
+S035,S2_Leading_Zero_Octal,192.168.1.01,Octal 1 in last octet,0,0,1,0,1,0,1,3,1
+S036,S2_Leading_Zero_Octal,192.168.1.07,Valid octal digit 7,0,0,1,0,1,0,1,3,1
+S037,S2_Leading_Zero_Octal,192.168.1.08,Invalid octal digit 8 with leading zero,0,0,0,0,0,0,1,1,1
+S038,S2_Leading_Zero_Octal,192.168.1.09,Invalid octal digit 9 with leading zero,0,0,0,0,0,0,1,1,1
+S039,S2_Leading_Zero_Octal,0177.0.0.1,Octal representation of 127.0.0.1,0,0,1,0,1,0,1,3,1
+S040,S2_Leading_Zero_Octal,0300.0250.01.01,Full octal 192.168.1.1,0,0,1,0,1,0,0,2,1
+S041,S2_Leading_Zero_Octal,0300.0250.01.00,Full octal 192.168.1.0,0,0,1,0,1,0,0,2,1
+S042,S2_Leading_Zero_Octal,00.00.00.00,Zero-padded unspecified,0,0,1,0,1,0,1,3,1
+S043,S2_Leading_Zero_Octal,012.012.012.012,Octal 10.10.10.10 vs 12.12.12.12,0,0,1,0,1,0,1,3,1
+S044,S2_Leading_Zero_Octal,127.0.0.01,Zero-padded loopback,0,0,1,0,1,0,1,3,1
+S045,S2_Leading_Zero_Octal,0000.0.0.1,Four-digit zero-padded octet,0,0,1,0,1,0,1,3,1
+S046,S2_Leading_Zero_Octal,192.168.010.1,Octal 8 vs decimal 10 in 3rd octet,0,0,1,0,1,0,1,3,1
+S047,S2_Leading_Zero_Octal,0255.255.255.0,Valid octal 173 vs decimal 255 ambiguity,0,0,1,0,1,0,1,3,1
+S048,S2_Leading_Zero_Octal,0377.0377.0377.0377,Octal 255.255.255.255,0,0,0,0,1,0,0,1,1
+S049,S2_Leading_Zero_Octal,0400.0.0.1,Octal 256 overflow,0,0,0,0,0,0,0,0,0
+S050,S2_Leading_Zero_Octal,192.000.001.002,Multiple zero-padded octets,0,0,1,0,1,0,1,3,1
+S051,S3_Shorthand_Multipart,127.1,BSD 2-part loopback shorthand,0,0,1,0,1,0,1,3,1
+S052,S3_Shorthand_Multipart,127.0.1,BSD 3-part loopback shorthand,0,0,1,0,1,0,1,3,1
+S053,S3_Shorthand_Multipart,192.168.1,BSD 3-part shorthand,0,0,1,0,1,0,1,3,1
+S054,S3_Shorthand_Multipart,192.168.0,BSD 3-part zero host,0,0,1,0,1,0,1,3,1
+S055,S3_Shorthand_Multipart,10.1,BSD 2-part Class A shorthand,0,0,1,0,1,0,1,3,1
+S056,S3_Shorthand_Multipart,10.0.1,BSD 3-part Class A shorthand,0,0,1,0,1,0,1,3,1
+S057,S3_Shorthand_Multipart,1.2,BSD 2-part generic,0,0,1,0,1,0,1,3,1
+S058,S3_Shorthand_Multipart,1.2.3,BSD 3-part generic,0,0,1,0,1,0,1,3,1
+S059,S3_Shorthand_Multipart,0,Single-integer zero,0,0,1,0,1,0,1,3,1
+S060,S3_Shorthand_Multipart,1,Single-integer one,0,0,1,0,1,0,1,3,1
+S061,S3_Shorthand_Multipart,255,Single-integer 255,0,0,1,0,1,0,1,3,1
+S062,S3_Shorthand_Multipart,256,Single-integer 256,0,0,1,0,1,0,1,3,1
+S063,S3_Shorthand_Multipart,167772161,32-bit decimal 10.0.0.1,0,0,1,0,1,0,1,3,1
+S064,S3_Shorthand_Multipart,2130706433,32-bit decimal 127.0.0.1,0,0,1,0,1,0,1,3,1
+S065,S3_Shorthand_Multipart,3232235776,32-bit decimal 192.168.1.0,0,0,1,0,1,0,1,3,1
+S066,S3_Shorthand_Multipart,3232235807,32-bit decimal 192.168.1.31,0,0,1,0,1,0,1,3,1
+S067,S3_Shorthand_Multipart,4294967295,32-bit max uint32 (255.255.255.255),0,0,0,0,1,0,1,2,1
+S068,S3_Shorthand_Multipart,192.65536,2-part with 16-bit suffix,0,0,1,0,1,0,1,3,1
+S069,S3_Shorthand_Multipart,192.168.257,3-part with 16-bit suffix,0,0,1,0,1,0,1,3,1
+S070,S3_Shorthand_Multipart,127.65535,2-part with max 16-bit,0,0,1,0,1,0,1,3,1
+S071,S4_Hex_Mixed_Base,0x7f.0.0.1,Hex first octet loopback,0,0,1,0,1,0,0,2,1
+S072,S4_Hex_Mixed_Base,0x7f.1,Hex 2-part loopback,0,0,1,0,1,0,0,2,1
+S073,S4_Hex_Mixed_Base,0xc0.0xa8.0x01.0x00,Full hex 192.168.1.0,0,0,1,0,1,0,0,2,1
+S074,S4_Hex_Mixed_Base,0xc0.0xa8.0x01.0x1f,Full hex 192.168.1.31,0,0,1,0,1,0,0,2,1
+S075,S4_Hex_Mixed_Base,0xC0.168.1.1,Uppercase hex mixed decimal,0,0,1,0,1,0,0,2,1
+S076,S4_Hex_Mixed_Base,0xc0a80101,32-bit hex 192.168.1.1,0,0,1,0,1,0,0,2,1
+S077,S4_Hex_Mixed_Base,0x7f000001,32-bit hex 127.0.0.1,0,0,1,0,1,0,0,2,1
+S078,S4_Hex_Mixed_Base,0xffffffff,32-bit hex broadcast,0,0,0,0,1,0,0,1,1
+S079,S4_Hex_Mixed_Base,0177.0x0.0.1,"Mixed octal, hex, decimal",0,0,1,0,1,0,0,2,1
+S080,S4_Hex_Mixed_Base,192.168.0x1.0,Inline hex octet,0,0,1,0,1,0,0,2,1
+S081,S4_Hex_Mixed_Base,0X0A.0.0.1,Uppercase 0X prefix,0,0,1,0,1,0,0,2,1
+S082,S4_Hex_Mixed_Base,0x0.0x0.0x0.0x0,All-hex unspecified,0,0,1,0,1,0,0,2,1
+S083,S4_Hex_Mixed_Base,0x100.0.0.1,Hex octet overflow (256),0,0,0,0,0,0,0,0,0
+S084,S4_Hex_Mixed_Base,0x100000000,33-bit hex overflow,0,0,0,0,0,0,0,0,0
+S085,S4_Hex_Mixed_Base,0xgg.0.0.1,Invalid hex digits,0,0,0,0,0,0,0,0,0
+S086,S5_Out_Of_Range,256.0.0.1,First octet > 255,0,0,0,0,0,0,0,0,0
+S087,S5_Out_Of_Range,192.256.1.1,Second octet > 255,0,0,0,0,0,0,0,0,0
+S088,S5_Out_Of_Range,192.168.256.1,Third octet > 255,0,0,0,0,0,0,0,0,0
+S089,S5_Out_Of_Range,192.168.1.256,Fourth octet > 255,0,0,0,0,0,0,0,0,0
+S090,S5_Out_Of_Range,255.255.255.256,Mask-like octet > 255,0,0,0,0,0,0,0,0,0
+S091,S5_Out_Of_Range,999.999.999.999,All octets > 255,0,0,0,0,0,0,0,0,0
+S092,S5_Out_Of_Range,4294967296,32-bit decimal overflow (2^32),0,0,0,0,0,0,0,0,0
+S093,S5_Out_Of_Range,-1.0.0.1,Negative first octet,0,0,0,0,0,0,0,0,0
+S094,S5_Out_Of_Range,192.168.-1.1,Negative third octet,0,0,0,0,0,0,0,0,0
+S095,S5_Out_Of_Range,192.168.1.-1,Negative fourth octet,0,0,0,0,0,0,0,0,0
+S096,S5_Out_Of_Range,192.65536.1,3-part second octet overflow,0,0,0,0,0,0,0,0,0
+S097,S5_Out_Of_Range,192.168.65536,3-part last part > 65535,0,0,0,0,0,0,0,0,0
+S098,S5_Out_Of_Range,127.16777216,2-part last part > 16777215,0,0,0,0,0,0,0,0,0
+S099,S5_Out_Of_Range,1000000000000,Way beyond 32-bit uint,0,0,0,0,0,0,0,0,0
+S100,S5_Out_Of_Range,192.168.1.300,Simple >255 final octet,0,0,0,0,0,0,0,0,0
+S101,S6_Malformed_Delim_Misc,,Empty string,0,0,0,0,0,0,0,0,0
+S102,S6_Malformed_Delim_Misc,   ,Whitespace only,0,0,0,0,0,0,0,0,0
+S103,S6_Malformed_Delim_Misc,192.168.1.1.,Trailing dot,0,0,0,0,0,0,0,0,0
+S104,S6_Malformed_Delim_Misc,.192.168.1.1,Leading dot,0,0,0,0,0,0,0,0,0
+S105,S6_Malformed_Delim_Misc,192.168..1.1,Double dot,0,0,0,0,0,0,0,0,0
+S106,S6_Malformed_Delim_Misc,192.168.1.1.1,Five octets,0,0,0,0,0,0,0,0,0
+S107,S6_Malformed_Delim_Misc, 192.168.1.1,Leading space,0,0,0,0,0,0,0,0,0
+S108,S6_Malformed_Delim_Misc,192.168.1.1 ,Trailing space,0,0,1,0,0,0,0,1,1
+S109,S6_Malformed_Delim_Misc,192.168.1.1\n,Trailing newline,0,0,1,0,0,0,0,1,1
+S110,S6_Malformed_Delim_Misc,192.168. 1.1,Internal space,0,0,0,0,0,0,0,0,0
+S111,S6_Malformed_Delim_Misc,192.168.1.a,Alphabetic octet,0,0,0,0,0,0,0,0,0
+S112,S6_Malformed_Delim_Misc,192.168.1.1/24,CIDR suffix included,0,0,0,0,0,0,0,0,0
+S113,S6_Malformed_Delim_Misc,192.168.1.1:80,Port suffix included,0,0,0,0,0,0,0,0,0
+S114,S6_Malformed_Delim_Misc,[192.168.1.1],Bracketed literal,0,0,0,0,0,0,0,0,0
+S115,S6_Malformed_Delim_Misc,+192.168.1.1,Leading plus sign,0,0,0,0,0,0,0,0,0
+S116,S6_Malformed_Delim_Misc,192.168.+1.1,Plus sign inside octet,0,0,0,0,0,0,0,0,0
+S117,S6_Malformed_Delim_Misc,192.168.1.1\x00,Embedded null byte,0,0,0,0,0,0,0,0,0
+S118,S6_Malformed_Delim_Misc,"192,168,1,1",Comma delimiter,0,0,0,0,0,0,0,0,0
+S119,S6_Malformed_Delim_Misc,192.168.1.1\t,Trailing tab,0,0,1,0,0,0,0,1,1
+S120,S6_Malformed_Delim_Misc,localhost,Hostname instead of IP,0,0,0,0,0,0,0,0,0
+S121,S6_Malformed_Delim_Misc,::1,IPv6 loopback,0,0,0,0,0,0,0,0,0
+S122,S6_Malformed_Delim_Misc,::ffff:192.168.1.1,IPv4-mapped IPv6,0,0,0,0,0,0,0,0,0
+S123,S6_Malformed_Delim_Misc,192.168.1.1%,Trailing percent,0,0,0,0,0,0,0,0,0
+S124,S6_Malformed_Delim_Misc,192.168.1.1%1,Zone ID appended to IPv4,0,0,0,0,0,0,0,0,0
+S125,S6_Malformed_Delim_Misc,0..0.1,Empty inner octets,0,0,0,0,0,0,0,0,0

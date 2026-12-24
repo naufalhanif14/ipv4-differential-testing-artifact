@@ -1,0 +1,656 @@
+{
+  "syntax": {
+    "total_vectors": 125,
+    "validators": {
+      "Python_ipaddress": {
+        "accepted": 30,
+        "rejected": 95,
+        "tp": 30,
+        "fp": 0,
+        "tn": 95,
+        "fn": 0,
+        "agreement_with_rfc": 100.0
+      },
+      "Winsock_inet_aton": {
+        "accepted": 79,
+        "rejected": 46,
+        "tp": 30,
+        "fp": 49,
+        "tn": 46,
+        "fn": 0,
+        "agreement_with_rfc": 60.8
+      },
+      "Winsock_inet_pton": {
+        "accepted": 30,
+        "rejected": 95,
+        "tp": 30,
+        "fp": 0,
+        "tn": 95,
+        "fn": 0,
+        "agreement_with_rfc": 100.0
+      },
+      "DotNet_IPAddress": {
+        "accepted": 79,
+        "rejected": 46,
+        "tp": 30,
+        "fp": 49,
+        "tn": 46,
+        "fn": 0,
+        "agreement_with_rfc": 60.8
+      },
+      "NodeJS_net_isIPv4": {
+        "accepted": 30,
+        "rejected": 95,
+        "tp": 30,
+        "fp": 0,
+        "tn": 95,
+        "fn": 0,
+        "agreement_with_rfc": 100.0
+      },
+      "Java_InetAddress_ofLiteral": {
+        "accepted": 66,
+        "rejected": 59,
+        "tp": 30,
+        "fp": 36,
+        "tn": 59,
+        "fn": 0,
+        "agreement_with_rfc": 71.2
+      }
+    },
+    "by_category": {
+      "S1_Canonical_Valid": {
+        "total": 30,
+        "disagreements": 0,
+        "accepted": {
+          "Python_ipaddress": 30,
+          "Winsock_inet_aton": 30,
+          "Winsock_inet_pton": 30,
+          "DotNet_IPAddress": 30,
+          "NodeJS_net_isIPv4": 30,
+          "Java_InetAddress_ofLiteral": 30
+        }
+      },
+      "S2_Leading_Zero_Octal": {
+        "total": 20,
+        "disagreements": 19,
+        "accepted": {
+          "Python_ipaddress": 0,
+          "Winsock_inet_aton": 16,
+          "Winsock_inet_pton": 0,
+          "DotNet_IPAddress": 17,
+          "NodeJS_net_isIPv4": 0,
+          "Java_InetAddress_ofLiteral": 16
+        }
+      },
+      "S3_Shorthand_Multipart": {
+        "total": 20,
+        "disagreements": 20,
+        "accepted": {
+          "Python_ipaddress": 0,
+          "Winsock_inet_aton": 19,
+          "Winsock_inet_pton": 0,
+          "DotNet_IPAddress": 20,
+          "NodeJS_net_isIPv4": 0,
+          "Java_InetAddress_ofLiteral": 20
+        }
+      },
+      "S4_Hex_Mixed_Base": {
+        "total": 15,
+        "disagreements": 12,
+        "accepted": {
+          "Python_ipaddress": 0,
+          "Winsock_inet_aton": 11,
+          "Winsock_inet_pton": 0,
+          "DotNet_IPAddress": 12,
+          "NodeJS_net_isIPv4": 0,
+          "Java_InetAddress_ofLiteral": 0
+        }
+      },
+      "S5_Out_Of_Range": {
+        "total": 15,
+        "disagreements": 0,
+        "accepted": {
+          "Python_ipaddress": 0,
+          "Winsock_inet_aton": 0,
+          "Winsock_inet_pton": 0,
+          "DotNet_IPAddress": 0,
+          "NodeJS_net_isIPv4": 0,
+          "Java_InetAddress_ofLiteral": 0
+        }
+      },
+      "S6_Malformed_Delim_Misc": {
+        "total": 25,
+        "disagreements": 3,
+        "accepted": {
+          "Python_ipaddress": 0,
+          "Winsock_inet_aton": 3,
+          "Winsock_inet_pton": 0,
+          "DotNet_IPAddress": 0,
+          "NodeJS_net_isIPv4": 0,
+          "Java_InetAddress_ofLiteral": 0
+        }
+      }
+    },
+    "disagreement_count": 54,
+    "pairwise_disagreements": {
+      "Python_ipaddress": {
+        "Python_ipaddress": 0,
+        "Winsock_inet_aton": 49,
+        "Winsock_inet_pton": 0,
+        "DotNet_IPAddress": 49,
+        "NodeJS_net_isIPv4": 0,
+        "Java_InetAddress_ofLiteral": 36
+      },
+      "Winsock_inet_aton": {
+        "Python_ipaddress": 49,
+        "Winsock_inet_aton": 0,
+        "Winsock_inet_pton": 49,
+        "DotNet_IPAddress": 6,
+        "NodeJS_net_isIPv4": 49,
+        "Java_InetAddress_ofLiteral": 19
+      },
+      "Winsock_inet_pton": {
+        "Python_ipaddress": 0,
+        "Winsock_inet_aton": 49,
+        "Winsock_inet_pton": 0,
+        "DotNet_IPAddress": 49,
+        "NodeJS_net_isIPv4": 0,
+        "Java_InetAddress_ofLiteral": 36
+      },
+      "DotNet_IPAddress": {
+        "Python_ipaddress": 49,
+        "Winsock_inet_aton": 6,
+        "Winsock_inet_pton": 49,
+        "DotNet_IPAddress": 0,
+        "NodeJS_net_isIPv4": 49,
+        "Java_InetAddress_ofLiteral": 17
+      },
+      "NodeJS_net_isIPv4": {
+        "Python_ipaddress": 0,
+        "Winsock_inet_aton": 49,
+        "Winsock_inet_pton": 0,
+        "DotNet_IPAddress": 49,
+        "NodeJS_net_isIPv4": 0,
+        "Java_InetAddress_ofLiteral": 36
+      },
+      "Java_InetAddress_ofLiteral": {
+        "Python_ipaddress": 36,
+        "Winsock_inet_aton": 19,
+        "Winsock_inet_pton": 36,
+        "DotNet_IPAddress": 17,
+        "NodeJS_net_isIPv4": 36,
+        "Java_InetAddress_ofLiteral": 0
+      }
+    }
+  },
+  "sample_disagreements": [
+    {
+      "vector_id": "S031",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "010.0.0.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S032",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.01.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S033",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.001.001",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S034",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.1.00",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S035",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.1.01",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S036",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.1.07",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S037",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.1.08",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": false,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": false,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S038",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.1.09",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": false,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": false,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S039",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0177.0.0.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S040",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0300.0250.01.01",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": false
+      }
+    },
+    {
+      "vector_id": "S041",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0300.0250.01.00",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": false
+      }
+    },
+    {
+      "vector_id": "S042",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "00.00.00.00",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S043",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "012.012.012.012",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S044",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "127.0.0.01",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S045",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0000.0.0.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S046",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.168.010.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S047",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0255.255.255.0",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S048",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "0377.0377.0377.0377",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": false,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": false
+      }
+    },
+    {
+      "vector_id": "S050",
+      "category": "S2_Leading_Zero_Octal",
+      "input": "192.000.001.002",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S051",
+      "category": "S3_Shorthand_Multipart",
+      "input": "127.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S052",
+      "category": "S3_Shorthand_Multipart",
+      "input": "127.0.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S053",
+      "category": "S3_Shorthand_Multipart",
+      "input": "192.168.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S054",
+      "category": "S3_Shorthand_Multipart",
+      "input": "192.168.0",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S055",
+      "category": "S3_Shorthand_Multipart",
+      "input": "10.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S056",
+      "category": "S3_Shorthand_Multipart",
+      "input": "10.0.1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S057",
+      "category": "S3_Shorthand_Multipart",
+      "input": "1.2",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S058",
+      "category": "S3_Shorthand_Multipart",
+      "input": "1.2.3",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S059",
+      "category": "S3_Shorthand_Multipart",
+      "input": "0",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S060",
+      "category": "S3_Shorthand_Multipart",
+      "input": "1",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    },
+    {
+      "vector_id": "S061",
+      "category": "S3_Shorthand_Multipart",
+      "input": "255",
+      "rfc_strict": false,
+      "results": {
+        "Python_ipaddress": false,
+        "Winsock_inet_aton": true,
+        "Winsock_inet_pton": false,
+        "DotNet_IPAddress": true,
+        "NodeJS_net_isIPv4": false,
+        "Java_InetAddress_ofLiteral": true
+      }
+    }
+  ],
+  "host_assignability": {
+    "total_vectors": 203,
+    "rfc_classic_assignable": 96,
+    "rfc_classic_rejected": 107,
+    "rfc_modern_p2p_diff_count": 2,
+    "python_ipv4interface_accepted": 196,
+    "python_ipv4interface_over_accept_vs_classic": 100,
+    "python_ipv4network_strict_accepted": 47,
+    "broadcast_only_model_false_accepts_vs_classic": 60,
+    "network_id_vectors_accepted_by_broadcast_only_model": 41,
+    "by_category": {
+      "H1_CaseStudy_27_Exhaustive": {
+        "total": 32,
+        "rfc_classic_ok": 30,
+        "rfc_p2p_ok": 30,
+        "py_iface_ok": 32,
+        "py_net_strict_ok": 1
+      },
+      "H2_All_CIDR_Boundaries": {
+        "total": 127,
+        "rfc_classic_ok": 59,
+        "rfc_p2p_ok": 61,
+        "py_iface_ok": 127,
+        "py_net_strict_ok": 33
+      },
+      "H3_Private_RFC1918": {
+        "total": 24,
+        "rfc_classic_ok": 6,
+        "rfc_p2p_ok": 6,
+        "py_iface_ok": 24,
+        "py_net_strict_ok": 9
+      },
+      "H4_Special_RFC6890": {
+        "total": 12,
+        "rfc_classic_ok": 1,
+        "rfc_p2p_ok": 1,
+        "py_iface_ok": 12,
+        "py_net_strict_ok": 4
+      },
+      "H5_Invalid_Masks": {
+        "total": 8,
+        "rfc_classic_ok": 0,
+        "rfc_p2p_ok": 0,
+        "py_iface_ok": 1,
+        "py_net_strict_ok": 0
+      }
+    }
+  }
+}

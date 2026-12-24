@@ -1,0 +1,114 @@
+[
+  {
+    "input": "010.0.0.1",
+    "winsock_inet_aton": "8.0.0.1",
+    "dotnet_ipaddress": "8.0.0.1",
+    "java25_ofLiteral": "10.0.0.1",
+    "value_mismatch": true,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "0177.0.0.1",
+    "winsock_inet_aton": "127.0.0.1",
+    "dotnet_ipaddress": "127.0.0.1",
+    "java25_ofLiteral": "177.0.0.1",
+    "value_mismatch": true,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "012.012.012.012",
+    "winsock_inet_aton": "10.10.10.10",
+    "dotnet_ipaddress": "10.10.10.10",
+    "java25_ofLiteral": "12.12.12.12",
+    "value_mismatch": true,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "192.168.010.1",
+    "winsock_inet_aton": "192.168.8.1",
+    "dotnet_ipaddress": "192.168.8.1",
+    "java25_ofLiteral": "192.168.10.1",
+    "value_mismatch": true,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "192.168.01.1",
+    "winsock_inet_aton": "192.168.1.1",
+    "dotnet_ipaddress": "192.168.1.1",
+    "java25_ofLiteral": "192.168.1.1",
+    "value_mismatch": false,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "192.168.1.07",
+    "winsock_inet_aton": "192.168.1.7",
+    "dotnet_ipaddress": "192.168.1.7",
+    "java25_ofLiteral": "192.168.1.7",
+    "value_mismatch": false,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "192.168.1.08",
+    "winsock_inet_aton": "REJECTED",
+    "dotnet_ipaddress": "REJECTED",
+    "java25_ofLiteral": "192.168.1.8",
+    "value_mismatch": false,
+    "accept_reject_mismatch": true
+  },
+  {
+    "input": "192.168.1.09",
+    "winsock_inet_aton": "REJECTED",
+    "dotnet_ipaddress": "REJECTED",
+    "java25_ofLiteral": "192.168.1.9",
+    "value_mismatch": false,
+    "accept_reject_mismatch": true
+  },
+  {
+    "input": "0255.255.255.0",
+    "winsock_inet_aton": "173.255.255.0",
+    "dotnet_ipaddress": "173.255.255.0",
+    "java25_ofLiteral": "255.255.255.0",
+    "value_mismatch": true,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "0300.0250.01.01",
+    "winsock_inet_aton": "192.168.1.1",
+    "dotnet_ipaddress": "192.168.1.1",
+    "java25_ofLiteral": "REJECTED",
+    "value_mismatch": false,
+    "accept_reject_mismatch": true
+  },
+  {
+    "input": "127.1",
+    "winsock_inet_aton": "127.0.0.1",
+    "dotnet_ipaddress": "127.0.0.1",
+    "java25_ofLiteral": "127.0.0.1",
+    "value_mismatch": false,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "192.168.1",
+    "winsock_inet_aton": "192.168.0.1",
+    "dotnet_ipaddress": "192.168.0.1",
+    "java25_ofLiteral": "192.168.0.1",
+    "value_mismatch": false,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "3232235776",
+    "winsock_inet_aton": "192.168.1.0",
+    "dotnet_ipaddress": "192.168.1.0",
+    "java25_ofLiteral": "192.168.1.0",
+    "value_mismatch": false,
+    "accept_reject_mismatch": false
+  },
+  {
+    "input": "0xc0a80101",
+    "winsock_inet_aton": "192.168.1.1",
+    "dotnet_ipaddress": "192.168.1.1",
+    "java25_ofLiteral": "REJECTED",
+    "value_mismatch": false,
+    "accept_reject_mismatch": true
+  }
+]
